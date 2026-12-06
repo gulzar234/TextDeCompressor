@@ -1,9 +1,9 @@
 # Lossless Text Compressor & Decompressor
 
-**Author:** YOUR NAME HERE
+**Author:** Gulzar Abdynazarova
 **Language:** Java
 
-- Presentation: PASTE_PRESENTATION_LINK
+- Presentation: https://docs.google.com/presentation/d/1SaRS5c9BlAs6YLxBdkgr7ljEQzwIvLV9jeUhXqaafs8/edit?usp=sharing
 - Video demo: PASTE_VIDEO_LINK
 
 ## 1. Overview
