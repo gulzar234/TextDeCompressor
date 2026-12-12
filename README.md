@@ -4,7 +4,7 @@
 **Language:** Java
 
 - Presentation: https://docs.google.com/presentation/d/1SaRS5c9BlAs6YLxBdkgr7ljEQzwIvLV9jeUhXqaafs8/edit?usp=sharing
-- Video demo: PASTE_VIDEO_LINK
+- Video demo: https://youtu.be/xlSY_ft8x-s?si=_LkXGZZjyzsrS89p
 
 ## 1. Overview
 
